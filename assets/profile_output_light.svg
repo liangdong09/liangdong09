@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" width="840" height="248" role="img" aria-label="Output Trend">
+  <defs>
+    <linearGradient id="pubOut_light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f2328" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#1f2328" stop-opacity="0.01" />
+    </linearGradient>
+  </defs>
+  <text x="0" y="32" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace' font-size="26" font-weight="700" letter-spacing="1.2" fill="#1f2328">LIANGDONG</text>
+  <line x1="0" y1="48" x2="840" y2="48" stroke="#1f2328" stroke-width="2" />
+  <text x="0" y="76" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="600" fill="#656d76">内容产出趋势</text>
+  <line x1="0" y1="226.0" x2="840" y2="226.0" stroke="#d0d7de" stroke-width="1" /><line x1="0" y1="161.0" x2="840" y2="161.0" stroke="#eaeef2" stroke-width="1" /><line x1="0" y1="96.0" x2="840" y2="96.0" stroke="#eaeef2" stroke-width="1" />
+  <path d="M 10.0 182.5 L 173.2 159.2 L 336.4 146.7 L 499.6 144.3 L 662.8 137.2 L 826.0 113.9 L 826.0 226.0 L 10.0 226.0 Z" fill="url(#pubOut_light)" />
+  <path d="M 10.0 182.5 L 173.2 159.2 L 336.4 146.7 L 499.6 144.3 L 662.8 137.2 L 826.0 113.9" fill="none" stroke="#1f2328" stroke-width="2.2" stroke-linejoin="round" />
+  <circle cx="10.0" cy="182.5" r="3.0" fill="#1f2328" /><circle cx="173.2" cy="159.2" r="3.0" fill="#1f2328" /><circle cx="336.4" cy="146.7" r="3.0" fill="#1f2328" /><circle cx="499.6" cy="144.3" r="3.0" fill="#1f2328" /><circle cx="662.8" cy="137.2" r="3.0" fill="#1f2328" /><circle cx="826.0" cy="113.9" r="5.0" fill="#c83e2b" />
+</svg>
