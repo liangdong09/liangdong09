@@ -9,7 +9,7 @@
   <line x1="0" y1="48" x2="840" y2="48" stroke="#e6edf3" stroke-width="2" />
   <text x="0" y="76" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="600" fill="#8b949e">内容产出趋势</text>
   <line x1="0" y1="226.0" x2="840" y2="226.0" stroke="#30363d" stroke-width="1" /><line x1="0" y1="161.0" x2="840" y2="161.0" stroke="#21262d" stroke-width="1" /><line x1="0" y1="96.0" x2="840" y2="96.0" stroke="#21262d" stroke-width="1" />
-  <path d="M 10.0 193.5 L 173.2 176.2 L 336.4 166.9 L 499.6 165.1 L 662.8 159.7 L 826.0 113.9 L 826.0 226.0 L 10.0 226.0 Z" fill="url(#pubOut_dark)" />
-  <path d="M 10.0 193.5 L 173.2 176.2 L 336.4 166.9 L 499.6 165.1 L 662.8 159.7 L 826.0 113.9" fill="none" stroke="#e6edf3" stroke-width="2.2" stroke-linejoin="round" />
-  <circle cx="10.0" cy="193.5" r="3.0" fill="#e6edf3" /><circle cx="173.2" cy="176.2" r="3.0" fill="#e6edf3" /><circle cx="336.4" cy="166.9" r="3.0" fill="#e6edf3" /><circle cx="499.6" cy="165.1" r="3.0" fill="#e6edf3" /><circle cx="662.8" cy="159.7" r="3.0" fill="#e6edf3" /><circle cx="826.0" cy="113.9" r="5.0" fill="#f85149" />
+  <path d="M 10.0 192.3 L 173.2 174.3 L 336.4 164.7 L 499.6 162.8 L 662.8 157.3 L 826.0 113.9 L 826.0 226.0 L 10.0 226.0 Z" fill="url(#pubOut_dark)" />
+  <path d="M 10.0 192.3 L 173.2 174.3 L 336.4 164.7 L 499.6 162.8 L 662.8 157.3 L 826.0 113.9" fill="none" stroke="#e6edf3" stroke-width="2.2" stroke-linejoin="round" />
+  <circle cx="10.0" cy="192.3" r="3.0" fill="#e6edf3" /><circle cx="173.2" cy="174.3" r="3.0" fill="#e6edf3" /><circle cx="336.4" cy="164.7" r="3.0" fill="#e6edf3" /><circle cx="499.6" cy="162.8" r="3.0" fill="#e6edf3" /><circle cx="662.8" cy="157.3" r="3.0" fill="#e6edf3" /><circle cx="826.0" cy="113.9" r="5.0" fill="#f85149" />
 </svg>
