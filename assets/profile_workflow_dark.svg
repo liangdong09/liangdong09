@@ -7,7 +7,7 @@
   </defs>
   <text x="0" y="24" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Helvetica, Arial, sans-serif' font-size="13" font-weight="600" fill="#8b949e">AI 协作趋势</text>
   <line x1="0" y1="178.0" x2="840" y2="178.0" stroke="#30363d" stroke-width="1" /><line x1="0" y1="112.0" x2="840" y2="112.0" stroke="#21262d" stroke-width="1" /><line x1="0" y1="46.0" x2="840" y2="46.0" stroke="#21262d" stroke-width="1" />
-  <path d="M 10.0 144.1 L 173.2 144.1 L 336.4 141.5 L 499.6 159.1 L 662.8 132.8 L 826.0 66.1 L 826.0 178.0 L 10.0 178.0 Z" fill="url(#pubAI_dark)" />
-  <path d="M 10.0 144.1 L 173.2 144.1 L 336.4 141.5 L 499.6 159.1 L 662.8 132.8 L 826.0 66.1" fill="none" stroke="#e6edf3" stroke-width="2.2" stroke-linejoin="round" />
-  <circle cx="10.0" cy="144.1" r="3.0" fill="#e6edf3" /><circle cx="173.2" cy="144.1" r="3.0" fill="#e6edf3" /><circle cx="336.4" cy="141.5" r="3.0" fill="#e6edf3" /><circle cx="499.6" cy="159.1" r="3.0" fill="#e6edf3" /><circle cx="662.8" cy="132.8" r="3.0" fill="#e6edf3" /><circle cx="826.0" cy="66.1" r="5.0" fill="#f85149" />
+  <path d="M 10.0 144.4 L 173.2 144.4 L 336.4 142.0 L 499.6 159.4 L 662.8 133.3 L 826.0 66.1 L 826.0 178.0 L 10.0 178.0 Z" fill="url(#pubAI_dark)" />
+  <path d="M 10.0 144.4 L 173.2 144.4 L 336.4 142.0 L 499.6 159.4 L 662.8 133.3 L 826.0 66.1" fill="none" stroke="#e6edf3" stroke-width="2.2" stroke-linejoin="round" />
+  <circle cx="10.0" cy="144.4" r="3.0" fill="#e6edf3" /><circle cx="173.2" cy="144.4" r="3.0" fill="#e6edf3" /><circle cx="336.4" cy="142.0" r="3.0" fill="#e6edf3" /><circle cx="499.6" cy="159.4" r="3.0" fill="#e6edf3" /><circle cx="662.8" cy="133.3" r="3.0" fill="#e6edf3" /><circle cx="826.0" cy="66.1" r="5.0" fill="#f85149" />
 </svg>
